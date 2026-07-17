@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +9,9 @@
     <link rel="stylesheet" href="../styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
         .project-detail-hero {
@@ -16,6 +19,7 @@
             background: linear-gradient(180deg, rgba(18, 24, 36, 0.4) 0%, rgba(8, 11, 18, 0) 100%);
             border-bottom: 1px solid var(--card-border);
         }
+
         .back-link {
             display: inline-flex;
             align-items: center;
@@ -25,21 +29,26 @@
             margin-bottom: 2rem;
             transition: var(--transition);
         }
+
         .back-link:hover {
             transform: translateX(-5px);
         }
+
         .detail-container {
             max-width: 1000px;
             margin: 0 auto;
         }
+
         .detail-header {
             margin-bottom: 3rem;
         }
+
         .detail-title {
             font-size: 3rem;
             margin-bottom: 1rem;
             font-weight: 800;
         }
+
         .detail-meta {
             display: flex;
             gap: 1.5rem;
@@ -47,66 +56,82 @@
             font-size: 0.95rem;
             flex-wrap: wrap;
         }
+
         .detail-meta span i {
             color: var(--accent-light);
             margin-right: 0.5rem;
         }
+
         .detail-image {
             width: 100%;
             border-radius: 24px;
             border: 1px solid var(--card-border);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
             margin-bottom: 4rem;
             max-height: 500px;
             object-fit: cover;
         }
+
         .detail-content {
             display: grid;
             grid-template-columns: 2fr 1fr;
             gap: 4rem;
         }
+
         @media (max-width: 768px) {
             .detail-content {
                 grid-template-columns: 1fr;
                 gap: 2.5rem;
             }
+
             .detail-title {
                 font-size: 2.2rem;
             }
         }
+
         .content-section {
             margin-bottom: 3rem;
         }
+
         .content-section h2 {
             font-size: 1.8rem;
             margin-bottom: 1.5rem;
             border-bottom: 2px solid var(--card-border);
             padding-bottom: 0.5rem;
         }
+
         .content-section p {
             color: var(--text-secondary);
             margin-bottom: 1.5rem;
             font-size: 1.05rem;
         }
+
+        .sidebar {
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+
         .sidebar-card {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
             border-radius: 20px;
             padding: 2rem;
-            position: sticky;
-            top: 100px;
             margin-bottom: 2rem;
         }
+
         .sidebar-card h3 {
             font-size: 1.3rem;
             margin-bottom: 1.5rem;
         }
+
         .sidebar-list {
             list-style: none;
             display: flex;
             flex-direction: column;
             gap: 1rem;
         }
+
         .sidebar-list li {
             display: flex;
             align-items: center;
@@ -114,11 +139,13 @@
             font-size: 0.95rem;
             color: var(--text-primary);
         }
+
         .sidebar-list li i {
             color: var(--accent-light);
         }
     </style>
 </head>
+
 <body>
     <header class="navbar">
         <div class="logo">Ewerton<span>.QA</span></div>
@@ -138,42 +165,80 @@
                     <i class="fas fa-arrow-left"></i> Voltar para Projetos
                 </a>
                 <div class="detail-header">
-                    <h1 class="detail-title">🛒 Loja Virtual - Testes Manuais</h1>
+                    <h1 class="detail-title">Loja Fictícia - Testes Manuais</h1>
                     <div class="detail-meta">
                         <span><i class="fas fa-tag"></i> Testes Manuais / Funcionais</span>
-                        <span><i class="fas fa-calendar-alt"></i> Julho, 2026</span>
                         <span><i class="fas fa-tasks"></i> Planejamento, Execução e Reporte</span>
                     </div>
                 </div>
 
-                <img src="../assets/project_ecommerce.png" alt="QA Testing Dashboard para Loja Virtual" class="detail-image">
+                <img src="../assets/project_ecommerce.png" alt="QA Testing Dashboard para Loja Virtual"
+                    class="detail-image">
 
                 <div class="detail-content">
                     <div class="main-content">
                         <div class="content-section">
-                            <h2>Resumo do Projeto</h2>
-                            <p>Este projeto simula a atuação completa de um Analista de QA no ciclo de vida de testes de uma plataforma de e-commerce fictícia. O foco principal foi garantir a integridade das funcionalidades mais críticas de compra, desde a busca de produtos até a finalização do pagamento e checkout.</p>
+                            <h2>Descrição</h2>
+                            <p>Este projeto simula a atuação completa de um Analista de QA no ciclo de vida de testes da plataforma de e-commerce fictícia <a href="https://sauce-demo.myshopify.com/" target="_blank" style="color: var(--accent-light); text-decoration: underline;">Sauce Demo</a>. Trata-se de uma simulação realística de análise e validação de uma loja virtual baseada em requisitos de usabilidade, fluxos de checkout e robustez transacional.</p>
                         </div>
 
                         <div class="content-section">
-                            <h2>Planejamento de Testes</h2>
-                            <p>Elaboração de um plano de testes detalhado contendo a definição do escopo de testes manuais, levantamento do ambiente, ferramentas utilizadas e a matriz de rastreabilidade com base nos requisitos da plataforma.</p>
+                            <h2>Objetivo</h2>
+                            <p>O objetivo principal é garantir a qualidade e a integridade de todas as principais funcionalidades e jornadas de compra da plataforma. Isso inclui mitigar o risco de falhas críticas em produção, validar a consistência das regras de negócio (como login, cálculo do carrinho, inserção de cupons e checkout de pagamento) e certificar que a experiência de uso seja fluida e livre de impedimentos.</p>
                         </div>
 
                         <div class="content-section">
-                            <h2>Casos de Teste (Cenários)</h2>
-                            <p>Mapeamento de cenários de sucesso e caminhos alternativos/exceções para funcionalidades como:</p>
-                            <ul>
-                                <li>Cadastro de novos usuários (com validação de campos obrigatórios).</li>
-                                <li>Busca e filtragem de produtos por categoria, preço e marca.</li>
-                                <li>Fluxo do carrinho (adicionar, alterar quantidade, remover itens).</li>
-                                <li>Checkout e simulação de pagamento (cartão de crédito aprovado, recusado, boleto e Pix).</li>
+                            <h2>Ferramentas</h2>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-top: 1.5rem;">
+                                <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--card-border); padding: 1.5rem; border-radius: 12px; display: flex; flex-direction: column; gap: 0.5rem; align-items: center; text-align: center;">
+                                    <i class="fab fa-trello" style="font-size: 2.2rem; color: var(--accent-light);"></i>
+                                    <span style="font-weight: 600; color: #fff; font-size: 0.95rem;">Trello</span>
+                                    <span style="font-size: 0.8rem; color: var(--text-secondary);">Gestão e tracking de bugs</span>
+                                </div>
+                                <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--card-border); padding: 1.5rem; border-radius: 12px; display: flex; flex-direction: column; gap: 0.5rem; align-items: center; text-align: center;">
+                                    <i class="fas fa-file-excel" style="font-size: 2.2rem; color: #217346;"></i>
+                                    <span style="font-weight: 600; color: #fff; font-size: 0.95rem;">Excel</span>
+                                    <span style="font-size: 0.8rem; color: var(--text-secondary);">Matriz e casos de testes</span>
+                                </div>
+                                <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--card-border); padding: 1.5rem; border-radius: 12px; display: flex; flex-direction: column; gap: 0.5rem; align-items: center; text-align: center;">
+                                    <i class="fab fa-chrome" style="font-size: 2.2rem; color: var(--accent-light);"></i>
+                                    <span style="font-weight: 600; color: #fff; font-size: 0.95rem;">Chrome DevTools</span>
+                                    <span style="font-size: 0.8rem; color: var(--text-secondary);">Inspeção e depuração web</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Processo</h2>
+                            <p>O processo de testes foi estruturado em fases sequenciais:</p>
+                            <ol style="margin-left: 1.5rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 0.8rem; line-height: 1.6; font-size: 1.05rem;">
+                                <li><strong>Análise de Requisitos:</strong> Estudo das especificações da loja para entender o fluxo esperado de cada funcionalidade.</li>
+                                <li><strong>Planejamento:</strong> Definição do escopo, dos critérios de aceite e dos tipos de teste a serem aplicados (Funcionais, Exploratórios, Negativos, etc.).</li>
+                                <li><strong>Projeto de Testes:</strong> Escrita dos cenários de teste detalhados no Excel, contemplando caminhos felizes e fluxos de exceção.</li>
+                                <li><strong>Execução:</strong> Execução manual de cada caso de teste em navegadores desktop e emuladores mobile com o suporte do DevTools.</li>
+                                <li><strong>Reporte de Bugs:</strong> Registro detalhado dos desvios identificados no Trello, contendo passos para reproduzir, severidade e prioridade.</li>
+                            </ol>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Evidências</h2>
+                            <p>Durante a execução dos testes manuais, todas as passagens de cenários críticos e comportamentos inesperados (defeitos) foram registradas por meio de prints de tela anotados, relatórios parciais de console de rede e vídeos de reprodução dos fluxos afetados, organizados de forma clara para facilitar a triagem dos desenvolvedores.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Documentação</h2>
+                            <p>Os principais artefatos que compõem a documentação deste projeto incluem:</p>
+                            <ul style="margin-left: 1.5rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 0.5rem; line-height: 1.6; font-size: 1.05rem;">
+                                <li><strong>Plano de Teste:</strong> Escopo, recursos, cronograma e estratégias.</li>
+                                <li><strong>Matriz de Rastreabilidade:</strong> Relação direta entre os requisitos e os casos de teste elaborados.</li>
+                                <li><strong>Caderno de Casos de Teste:</strong> Roteiros com passos, dados de teste e resultados esperados.</li>
+                                <li><strong>Quadro de Bugs:</strong> Registro e progresso das falhas encontradas.</li>
                             </ul>
                         </div>
 
                         <div class="content-section">
-                            <h2>Relatório de Bugs & Evidências</h2>
-                            <p>Documentação detalhada dos defeitos encontrados durante a execução. Cada reporte inclui: título claro, severidade, prioridade, passos para reproduzir, comportamento esperado, comportamento observado e evidências visuais (prints).</p>
+                            <h2>Resultado</h2>
+                            <p>Como resultado do esforço de teste, as principais vulnerabilidades no fluxo de pagamento e validações de cupom de desconto foram detectadas e documentadas com sucesso, permitindo as devidas correções antes da disponibilização em ambiente simulado e assegurando uma jornada de compra limpa para o cliente final.</p>
                         </div>
                     </div>
 
@@ -209,4 +274,5 @@
         <p class="made-with">Desenvolvido com foco em Qualidade.</p>
     </footer>
 </body>
+
 </html>
