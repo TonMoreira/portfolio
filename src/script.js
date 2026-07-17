@@ -58,7 +58,7 @@ window.addEventListener('scroll', () => {
 });
 
 // Reveal animations on scroll
-const revealElements = document.querySelectorAll('.timeline-item, .skill-card, .edu-card, .stat-item, .contact-box');
+const revealElements = document.querySelectorAll('.timeline-item, .skill-card, .edu-card, .stat-item, .contact-box, .project-card');
 
 const revealOptions = {
     threshold: 0.1,

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detalhamento do projeto de Testes Manuais na Loja Virtual - Ewerton Moreira">
+    <title>Loja Virtual - Testes Manuais | Ewerton Moreira</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .project-detail-hero {
+            padding: 8rem 5% 4rem;
+            background: linear-gradient(180deg, rgba(18, 24, 36, 0.4) 0%, rgba(8, 11, 18, 0) 100%);
+            border-bottom: 1px solid var(--card-border);
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent-light);
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+        .back-link:hover {
+            transform: translateX(-5px);
+        }
+        .detail-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .detail-header {
+            margin-bottom: 3rem;
+        }
+        .detail-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+        .detail-meta {
+            display: flex;
+            gap: 1.5rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            flex-wrap: wrap;
+        }
+        .detail-meta span i {
+            color: var(--accent-light);
+            margin-right: 0.5rem;
+        }
+        .detail-image {
+            width: 100%;
+            border-radius: 24px;
+            border: 1px solid var(--card-border);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            margin-bottom: 4rem;
+            max-height: 500px;
+            object-fit: cover;
+        }
+        .detail-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+        }
+        @media (max-width: 768px) {
+            .detail-content {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .detail-title {
+                font-size: 2.2rem;
+            }
+        }
+        .content-section {
+            margin-bottom: 3rem;
+        }
+        .content-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--card-border);
+            padding-bottom: 0.5rem;
+        }
+        .content-section p {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+        .sidebar-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 2rem;
+            position: sticky;
+            top: 100px;
+            margin-bottom: 2rem;
+        }
+        .sidebar-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+        }
+        .sidebar-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .sidebar-list li {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+        }
+        .sidebar-list li i {
+            color: var(--accent-light);
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Ewerton<span>.QA</span></div>
+        <nav>
+            <ul>
+                <li><a href="../../index.html#home">Home</a></li>
+                <li><a href="../../index.html#projetos" class="active">Projetos</a></li>
+                <li><a href="../../index.html#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article class="project-detail-hero">
+            <div class="detail-container">
+                <a href="../../index.html#projetos" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Voltar para Projetos
+                </a>
+                <div class="detail-header">
+                    <h1 class="detail-title">🛒 Loja Virtual - Testes Manuais</h1>
+                    <div class="detail-meta">
+                        <span><i class="fas fa-tag"></i> Testes Manuais / Funcionais</span>
+                        <span><i class="fas fa-calendar-alt"></i> Julho, 2026</span>
+                        <span><i class="fas fa-tasks"></i> Planejamento, Execução e Reporte</span>
+                    </div>
+                </div>
+
+                <img src="../assets/project_ecommerce.png" alt="QA Testing Dashboard para Loja Virtual" class="detail-image">
+
+                <div class="detail-content">
+                    <div class="main-content">
+                        <div class="content-section">
+                            <h2>Resumo do Projeto</h2>
+                            <p>Este projeto simula a atuação completa de um Analista de QA no ciclo de vida de testes de uma plataforma de e-commerce fictícia. O foco principal foi garantir a integridade das funcionalidades mais críticas de compra, desde a busca de produtos até a finalização do pagamento e checkout.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Planejamento de Testes</h2>
+                            <p>Elaboração de um plano de testes detalhado contendo a definição do escopo de testes manuais, levantamento do ambiente, ferramentas utilizadas e a matriz de rastreabilidade com base nos requisitos da plataforma.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Casos de Teste (Cenários)</h2>
+                            <p>Mapeamento de cenários de sucesso e caminhos alternativos/exceções para funcionalidades como:</p>
+                            <ul>
+                                <li>Cadastro de novos usuários (com validação de campos obrigatórios).</li>
+                                <li>Busca e filtragem de produtos por categoria, preço e marca.</li>
+                                <li>Fluxo do carrinho (adicionar, alterar quantidade, remover itens).</li>
+                                <li>Checkout e simulação de pagamento (cartão de crédito aprovado, recusado, boleto e Pix).</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Relatório de Bugs & Evidências</h2>
+                            <p>Documentação detalhada dos defeitos encontrados durante a execução. Cada reporte inclui: título claro, severidade, prioridade, passos para reproduzir, comportamento esperado, comportamento observado e evidências visuais (prints).</p>
+                        </div>
+                    </div>
+
+                    <aside class="sidebar">
+                        <div class="sidebar-card">
+                            <h3>Entregáveis do Projeto</h3>
+                            <ul class="sidebar-list">
+                                <li><i class="fas fa-check-circle"></i> Plano de Testes</li>
+                                <li><i class="fas fa-check-circle"></i> Matriz de Rastreabilidade</li>
+                                <li><i class="fas fa-check-circle"></i> Casos de Teste</li>
+                                <li><i class="fas fa-check-circle"></i> Relatório de Bugs (Jira/Trello)</li>
+                                <li><i class="fas fa-check-circle"></i> Evidências de Sucesso e Falha</li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-card">
+                            <h3>Competências Aplicadas</h3>
+                            <ul class="sidebar-list">
+                                <li><i class="fas fa-code-branch"></i> Pensamento Analítico</li>
+                                <li><i class="fas fa-bug"></i> Testes Funcionais</li>
+                                <li><i class="fas fa-search"></i> Testes Exploratórios</li>
+                                <li><i class="fas fa-desktop"></i> Testes de Interface (UI)</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ewerton Moreira. Todos os direitos reservados.</p>
+        <p class="made-with">Desenvolvido com foco em Qualidade.</p>
+    </footer>
+</body>
+</html>
